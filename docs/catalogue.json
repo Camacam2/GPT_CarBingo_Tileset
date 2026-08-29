@@ -1,8 +1,7 @@
 {
   "schemaVersion": 1,
-  "catalogueVersion": "custom-2026.08.30.1",
-  "updatedAt": "2026-08-30T10:00:00Z",
-
+  "catalogueVersion": "custom-2026.08.30.2",
+  "updatedAt": "2026-08-29T20:45:00Z",
   "tilePalette": {
     "algorithm": "fnv1a-mod-v1",
     "colours": [
@@ -20,7 +19,32 @@
       "#D3D9A8"
     ]
   },
-
+  "quickSetGroups": [
+    {
+      "id": "journey-type",
+      "name": "Journey type",
+      "icon": "mdi-road-variant",
+      "order": 10
+    },
+    {
+      "id": "journey-length",
+      "name": "Journey length",
+      "icon": "mdi-timer-outline",
+      "order": 20
+    },
+    {
+      "id": "difficulty",
+      "name": "Difficulty",
+      "icon": "mdi-star-outline",
+      "order": 30
+    },
+    {
+      "id": "tile-category",
+      "name": "What to spot",
+      "icon": "mdi-shape-outline",
+      "order": 40
+    }
+  ],
   "tiles": [
     {
       "id": "campervan",
@@ -45,10 +69,10 @@
       "difficulty": "common"
     }
   ],
-
   "quickSets": [
     {
       "id": "motorway-trip",
+      "groupId": "journey-type",
       "name": "Motorway trip",
       "description": "Things commonly spotted on a motorway journey.",
       "icon": "mdi-highway",
@@ -62,6 +86,120 @@
         "roadworks",
         "number-50",
         "wind-turbine"
+      ]
+    },
+    {
+      "id": "short-journey",
+      "groupId": "journey-length",
+      "name": "Short journey",
+      "description": "Common sights suitable for a shorter journey.",
+      "icon": "mdi-timer-sand",
+      "match": {
+        "difficulty": [
+          "common"
+        ]
+      }
+    },
+    {
+      "id": "common-tiles",
+      "groupId": "difficulty",
+      "name": "Common tiles",
+      "description": "Sights that should appear regularly on most journeys.",
+      "icon": "mdi-star",
+      "match": {
+        "difficulty": [
+          "common"
+        ]
+      }
+    },
+    {
+      "id": "uncommon-tiles",
+      "groupId": "difficulty",
+      "name": "Uncommon tiles",
+      "description": "Less predictable sights for a longer game.",
+      "icon": "mdi-star-half-full",
+      "match": {
+        "difficulty": [
+          "uncommon"
+        ]
+      }
+    },
+    {
+      "id": "rare-tiles",
+      "groupId": "difficulty",
+      "name": "Rare tiles",
+      "description": "Hard-to-find sights that can be excluded on shorter journeys.",
+      "icon": "mdi-star-shooting",
+      "match": {
+        "difficulty": [
+          "rare"
+        ]
+      }
+    },
+    {
+      "id": "vehicles",
+      "groupId": "tile-category",
+      "name": "Vehicles",
+      "description": "Cars, public transport and other vehicles.",
+      "icon": "mdi-car-multiple",
+      "match": {
+        "category": [
+          "vehicles"
+        ]
+      }
+    },
+    {
+      "id": "road-features",
+      "groupId": "tile-category",
+      "name": "Road features",
+      "description": "Road signs, junctions and infrastructure.",
+      "icon": "mdi-road",
+      "match": {
+        "category": [
+          "roads"
+        ]
+      }
+    },
+    {
+      "id": "places",
+      "groupId": "tile-category",
+      "name": "Places",
+      "description": "Buildings, services and landmarks.",
+      "icon": "mdi-map-marker-outline",
+      "match": {
+        "category": [
+          "places"
+        ]
+      }
+    },
+    {
+      "id": "animals",
+      "groupId": "tile-category",
+      "name": "Animals",
+      "description": "Animals seen beside or on the road.",
+      "icon": "mdi-paw",
+      "match": {
+        "category": [
+          "animals"
+        ]
+      }
+    },
+    {
+      "id": "rare-vehicles",
+      "groupId": "difficulty",
+      "name": "Rare vehicles",
+      "description": "An example combining difficulty and category rules.",
+      "icon": "mdi-car-emergency",
+      "match": {
+        "difficulty": [
+          "rare"
+        ],
+        "category": [
+          "vehicles"
+        ]
+      },
+      "excludeTileIds": [
+        "ice-cream-van"
       ]
     }
   ]
