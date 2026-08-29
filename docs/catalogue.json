@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "catalogueVersion": "custom-2026.08.30.1",
+  "updatedAt": "2026-08-30T10:00:00Z",
+
+  "tilePalette": {
+    "algorithm": "fnv1a-mod-v1",
+    "colours": [
+      "#F1B8B8",
+      "#F3C6A5",
+      "#E9D99B",
+      "#BED3A8",
+      "#A9D8C0",
+      "#A8D5CF",
+      "#B7CFE7",
+      "#CDC0E4",
+      "#DFB9D3",
+      "#EDB3A7",
+      "#D9C4A7",
+      "#D3D9A8"
+    ]
+  },
+
+  "tiles": [
+    {
+      "id": "campervan",
+      "name": "Campervan",
+      "category": "vehicles",
+      "icon": "mdi-rv-truck",
+      "difficulty": "uncommon"
+    },
+    {
+      "id": "service-station",
+      "name": "Motorway services",
+      "category": "places",
+      "icon": "mdi-food-fork-drink",
+      "difficulty": "common"
+    },
+    {
+      "id": "number-30",
+      "name": "30 mph sign",
+      "category": "roads",
+      "icon": "mdi-circle-outline",
+      "symbolText": "30",
+      "difficulty": "common"
+    }
+  ],
+
+  "quickSets": [
+    {
+      "id": "motorway-trip",
+      "name": "Motorway trip",
+      "description": "Things commonly spotted on a motorway journey.",
+      "icon": "mdi-highway",
+      "tileIds": [
+        "lorry",
+        "bus",
+        "motorbike",
+        "campervan",
+        "service-station",
+        "bridge",
+        "roadworks",
+        "number-50",
+        "wind-turbine"
+      ]
+    }
+  ]
+}
